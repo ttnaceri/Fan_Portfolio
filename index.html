@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ttnaceri — Web Developer, Game Developer va Indie Builder portfolio.">
+  <title>ttnaceri — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <header class="nav">
+    <a class="logo" href="#home">F<span>.</span></a>
+    <nav>
+      <a href="#about">Men haqimda</a>
+      <a href="#projects">Loyihalar</a>
+      <a href="#skills">Ko‘nikmalar</a>
+      <a href="#timeline">Yo‘l</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Theme">☼</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <div class="status"><i></i> Building something new</div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>ttnaceri<span>.</span></h1>
+        <h2>Web Developer &amp; Indie Builder</h2>
+        <p class="lead">Web saytlar, o‘yinlar va raqamli platformalar yaratishni yaxshi ko‘raman. G‘oyani oddiy prototipdan ishlaydigan mahsulotgacha olib boraman.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Loyihalarim →</a>
+          <a class="btn ghost" href="#contact">Bog‘lanish</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="terminal-top"><span></span><span></span><span></span><b>ttnaceri@email.com:~</b></div>
+        <pre><code><span class="c">const</span> developer = {
+  name: <span class="s">"ttnaceri"</span>,
+  focus: <span class="s">"Web & Games"</span>,
+  stack: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>],
+  mindset: <span class="s">"Build → Test → Improve"</span>,
+  status: <span class="s">"Always learning"</span>
+};</code></pre>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head"><span>01</span><h2>Men haqimda</h2></div>
+      <div class="about-grid">
+        <div>
+          <p class="big">Men tajriba qilish, yangi g‘oyalarni mahsulotga aylantirish va web texnologiyalar bilan ishlashga qiziqadigan mustaqil developer-man.</p>
+          <p>Asosiy yo‘nalishlarim — frontend, interaktiv web ilovalar, browser o‘yinlari va raqamli platformalar. Men ko‘pincha loyihani noldan boshlayman: g‘oya, UX, dizayn, frontend, funksiyalar va deploy.</p>
+        </div>
+        <div class="facts">
+          <div><span>Asosiy yo‘nalish</span><strong>Web Development</strong></div>
+          <div><span>Qiziqish</span><strong>Games & Platforms</strong></div>
+          <div><span>Uslub</span><strong>Build from scratch</strong></div>
+          <div><span>Hosting</span><strong>GitHub Pages / Static Web</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head"><span>02</span><h2>Tanlangan loyihalar</h2></div>
+      <div class="project-grid">
+        <article class="project featured">
+          <div class="project-top"><span class="tag">PLATFORM</span><span>01</span></div>
+          <h3>Vapyn / Vcoin Ecosystem</h3>
+          <p>Vcoin, wallet, transfer, deposit, buy/sell va admin boshqaruvi kabi funksiyalarga ega raqamli to‘lov ekotizimi g‘oyasi.</p>
+          <div class="chips"><b>HTML</b><b>CSS</b><b>JavaScript</b><b>API</b></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="tag">GAME</span><span>02</span></div>
+          <h3>ClickedCoin</h3>
+          <p>ClickedCoin, Earneds, XP, missions, exchange, inventory, referral, Royale Pass va boshqa game-economy mexanizmlari bilan clicker platforma.</p>
+          <div class="chips"><b>JavaScript</b><b>Game UI</b><b>Economy</b></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="tag">GAME</span><span>03</span></div>
+          <h3>UNO Browser Game</h3>
+          <p>PIN orqali xonaga kirish, nickname/avatar, spectator, public/private room, UNO qoidalari va virtual currency integratsiyasi rejalashtirilgan browser o‘yini.</p>
+          <div class="chips"><b>HTML</b><b>CSS</b><b>JavaScript</b></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="tag">3D GAME</span><span>04</span></div>
+          <h3>Ultimate Truck Uzbekistan</h3>
+          <p>O‘zbekiston yo‘llari, shaharlar, transport, tog‘lar, ko‘priklar va boshqa muhit elementlariga ega browser truck simulator konsepsiyasi.</p>
+          <div class="chips"><b>Three.js</b><b>WebGL</b><b>3D</b></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="tag">PLATFORM</span><span>05</span></div>
+          <h3>Web Marketplace</h3>
+          <p>Odamlar o‘z web saytlarini joylashtirishi, sotishi va boshqa foydalanuvchilar sotib olishi mumkin bo‘lgan marketplace konsepsiyasi.</p>
+          <div class="chips"><b>Web</b><b>Marketplace</b><b>UI/UX</b></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="tag">ARCHIVE</span><span>06</span></div>
+          <h3>HArchieve</h3>
+          <p>Ko‘plab fayllar, modlar va arxivlarni tartibli saqlash va ularga qulay kirish uchun web archive konsepsiyasi.</p>
+          <div class="chips"><b>HTML</b><b>CSS</b><b>JavaScript</b><b>GitHub Pages</b></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head"><span>03</span><h2>Ko‘nikmalar</h2></div>
+      <div class="skills-grid">
+        <div class="skill-box"><span class="icon">⌘</span><h3>Frontend</h3><p>HTML5, CSS3, JavaScript, Responsive UI, animations, interactive interfaces</p></div>
+        <div class="skill-box"><span class="icon">◈</span><h3>Game Development</h3><p>Browser games, game economy, UI systems, Three.js, WebGL va gameplay konsepsiyalari</p></div>
+        <div class="skill-box"><span class="icon">⚙</span><h3>Tools</h3><p>VS Code, GitHub, GitHub Pages, Canva, Blender va AI-assisted development</p></div>
+        <div class="skill-box"><span class="icon">✦</span><h3>Product Thinking</h3><p>Platforma g‘oyasi, UX flow, virtual economy, admin panel va feature planning</p></div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="section-head"><span>04</span><h2>Development journey</h2></div>
+      <div class="timeline">
+        <div class="event"><span>2026</span><div><h3>Web & Game Projects</h3><p>Web platformalar, browser o‘yinlari, virtual currency va admin tizimlari ustida faol ishlash.</p></div></div>
+        <div class="event"><span>2026</span><div><h3>3D & Interactive Web</h3><p>Three.js, 3D assetlar, map design va browser simulator loyihalarini o‘rganish.</p></div></div>
+        <div class="event"><span>NOW</span><div><h3>Next Level</h3><p>G‘oyalarni yanada professional, tezkor va foydalanuvchi uchun qulay mahsulotlarga aylantirish.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section vision">
+      <div class="vision-card">
+        <span class="tag">CURRENT MINDSET</span>
+        <h2>“G‘oya faqat g‘oya bo‘lib qolmasligi kerak.”</h2>
+        <p>Men uchun eng qiziq qismi — “buni qanday qilsam bo‘ladi?” degan savolga javob topib, uni real ishlaydigan loyihaga aylantirish.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-head"><span>05</span><h2>Aloqa</h2></div>
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow">LET'S BUILD</p>
+          <h2>Biror loyiha ustida ishlaymizmi?</h2>
+          <p>Bu portfolio hozircha mening asosiy yo‘nalishlarim va loyihalarimni ko‘rsatadi. Keyinchalik GitHub, Telegram va boshqa professional profillar shu yerga qo‘shilishi mumkin.</p>
+        </div>
+        <a class="btn primary" href="mailto:your-email@email.com">Email yozish ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 ttnaceri</span>
+    <span>Built with HTML • CSS • JavaScript</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
